@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="39" passed="39" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-02T20:22:48 EDT" name="Urban Collection - Suite de Pruebas" finished-at="2026-04-02T20:25:51 EDT" duration-ms="182659">
+    <groups>
+    </groups>
+    <test started-at="2026-04-02T20:22:48 EDT" name="HU-01: Gestión de Productos" finished-at="2026-04-02T20:23:39 EDT" duration-ms="50758">
+      <class name="com.urbancollection.selenium.tests.ProductoTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:48 EDT" name="setUp" finished-at="2026-04-02T20:22:51 EDT" duration-ms="2397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_crearProductoCaminoFeliz()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:51 EDT" name="tc01_crearProductoCaminoFeliz" description="TC-01: Crear producto válido - Camino Feliz" finished-at="2026-04-02T20:22:53 EDT" duration-ms="2611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_crearProductoCaminoFeliz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:53 EDT" name="tearDown" finished-at="2026-04-02T20:22:54 EDT" duration-ms="528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:54 EDT" name="setUp" finished-at="2026-04-02T20:22:55 EDT" duration-ms="1081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_listarProductos()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:55 EDT" name="tc02_listarProductos" description="TC-02: Listar productos - Camino Feliz" finished-at="2026-04-02T20:22:56 EDT" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_listarProductos -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:56 EDT" name="tearDown" finished-at="2026-04-02T20:22:56 EDT" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:56 EDT" name="setUp" finished-at="2026-04-02T20:22:57 EDT" duration-ms="852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_crearProductoSinNombre()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:22:57 EDT" name="tc03_crearProductoSinNombre" description="TC-03: Crear producto sin nombre - Prueba Negativa" finished-at="2026-04-02T20:23:08 EDT" duration-ms="11056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_crearProductoSinNombre -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:08 EDT" name="tearDown" finished-at="2026-04-02T20:23:08 EDT" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:08 EDT" name="setUp" finished-at="2026-04-02T20:23:09 EDT" duration-ms="800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_crearProductoPrecioInvalido()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:09 EDT" name="tc04_crearProductoPrecioInvalido" description="TC-04: Crear producto con precio 0 - Prueba Negativa" finished-at="2026-04-02T20:23:20 EDT" duration-ms="11106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_crearProductoPrecioInvalido -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:20 EDT" name="tearDown" finished-at="2026-04-02T20:23:20 EDT" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:20 EDT" name="setUp" finished-at="2026-04-02T20:23:21 EDT" duration-ms="794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_crearProductoStockCero()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:21 EDT" name="tc05_crearProductoStockCero" description="TC-05: Crear producto con stock 0 - Prueba de Límites" finished-at="2026-04-02T20:23:22 EDT" duration-ms="1043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_crearProductoStockCero -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:22 EDT" name="tearDown" finished-at="2026-04-02T20:23:22 EDT" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:22 EDT" name="setUp" finished-at="2026-04-02T20:23:23 EDT" duration-ms="852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_crearProductoStockNegativo()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:23 EDT" name="tc06_crearProductoStockNegativo" description="TC-06: Crear producto con stock negativo - Prueba Negativa" finished-at="2026-04-02T20:23:34 EDT" duration-ms="10989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_crearProductoStockNegativo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:34 EDT" name="tearDown" finished-at="2026-04-02T20:23:34 EDT" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:34 EDT" name="setUp" finished-at="2026-04-02T20:23:35 EDT" duration-ms="979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_crearProductoNombre200Chars()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:35 EDT" name="tc07_crearProductoNombre200Chars" description="TC-07: Nombre con 200 caracteres - Prueba de Límites" finished-at="2026-04-02T20:23:36 EDT" duration-ms="1335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_crearProductoNombre200Chars -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:36 EDT" name="tearDown" finished-at="2026-04-02T20:23:37 EDT" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:37 EDT" name="setUp" finished-at="2026-04-02T20:23:38 EDT" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_accederFormularioEdicion()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:38 EDT" name="tc08_accederFormularioEdicion" description="TC-08: Acceder a formulario de edición - Camino Feliz" finished-at="2026-04-02T20:23:39 EDT" duration-ms="1036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_accederFormularioEdicion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.ProductoTest@22b2d9e3]" started-at="2026-04-02T20:23:39 EDT" name="tearDown" finished-at="2026-04-02T20:23:39 EDT" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbancollection.selenium.tests.ProductoTest -->
+    </test> <!-- HU-01: Gestión de Productos -->
+    <test started-at="2026-04-02T20:23:39 EDT" name="HU-02: Gestión de Usuarios" finished-at="2026-04-02T20:24:25 EDT" duration-ms="45971">
+      <class name="com.urbancollection.selenium.tests.UsuarioTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:39 EDT" name="setUp" finished-at="2026-04-02T20:23:40 EDT" duration-ms="862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_crearUsuarioCaminoFeliz()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:40 EDT" name="tc01_crearUsuarioCaminoFeliz" description="TC-01: Crear usuario válido - Camino Feliz" finished-at="2026-04-02T20:23:41 EDT" duration-ms="1285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_crearUsuarioCaminoFeliz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:41 EDT" name="tearDown" finished-at="2026-04-02T20:23:41 EDT" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:41 EDT" name="setUp" finished-at="2026-04-02T20:23:42 EDT" duration-ms="799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_listarUsuarios()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:42 EDT" name="tc02_listarUsuarios" description="TC-02: Listar usuarios - Camino Feliz" finished-at="2026-04-02T20:23:43 EDT" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_listarUsuarios -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:43 EDT" name="tearDown" finished-at="2026-04-02T20:23:43 EDT" duration-ms="248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:43 EDT" name="setUp" finished-at="2026-04-02T20:23:44 EDT" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_crearUsuarioSinNombre()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:44 EDT" name="tc03_crearUsuarioSinNombre" description="TC-03: Crear usuario sin nombre - Prueba Negativa" finished-at="2026-04-02T20:23:55 EDT" duration-ms="10893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_crearUsuarioSinNombre -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:55 EDT" name="tearDown" finished-at="2026-04-02T20:23:55 EDT" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:55 EDT" name="setUp" finished-at="2026-04-02T20:23:56 EDT" duration-ms="972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_crearUsuarioSinEmail()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:23:56 EDT" name="tc04_crearUsuarioSinEmail" description="TC-04: Crear usuario sin email - Prueba Negativa" finished-at="2026-04-02T20:24:07 EDT" duration-ms="10763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_crearUsuarioSinEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:07 EDT" name="tearDown" finished-at="2026-04-02T20:24:07 EDT" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:07 EDT" name="setUp" finished-at="2026-04-02T20:24:08 EDT" duration-ms="851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_crearUsuarioEmailInvalido()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:08 EDT" name="tc05_crearUsuarioEmailInvalido" description="TC-05: Email con formato inválido - Prueba Negativa" finished-at="2026-04-02T20:24:19 EDT" duration-ms="10896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_crearUsuarioEmailInvalido -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:19 EDT" name="tearDown" finished-at="2026-04-02T20:24:19 EDT" duration-ms="283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:19 EDT" name="setUp" finished-at="2026-04-02T20:24:20 EDT" duration-ms="846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_crearUsuarioNombreMinimo()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:20 EDT" name="tc06_crearUsuarioNombreMinimo" description="TC-06: Nombre con 1 carácter - Prueba de Límites" finished-at="2026-04-02T20:24:21 EDT" duration-ms="945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_crearUsuarioNombreMinimo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:21 EDT" name="tearDown" finished-at="2026-04-02T20:24:21 EDT" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:21 EDT" name="setUp" finished-at="2026-04-02T20:24:22 EDT" duration-ms="862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_crearUsuarioEmailLimite()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:22 EDT" name="tc07_crearUsuarioEmailLimite" description="TC-07: Email con 150 caracteres - Prueba de Límites" finished-at="2026-04-02T20:24:23 EDT" duration-ms="1053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_crearUsuarioEmailLimite -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:23 EDT" name="tearDown" finished-at="2026-04-02T20:24:23 EDT" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:23 EDT" name="setUp" finished-at="2026-04-02T20:24:24 EDT" duration-ms="821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_accederFormularioEdicion()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:24 EDT" name="tc08_accederFormularioEdicion" description="TC-08: Acceder formulario de edición - Camino Feliz" finished-at="2026-04-02T20:24:25 EDT" duration-ms="984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_accederFormularioEdicion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a]" started-at="2026-04-02T20:24:25 EDT" name="tearDown" finished-at="2026-04-02T20:24:25 EDT" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbancollection.selenium.tests.UsuarioTest -->
+    </test> <!-- HU-02: Gestión de Usuarios -->
+    <test started-at="2026-04-02T20:24:25 EDT" name="HU-03: Gestión de Cupones" finished-at="2026-04-02T20:25:03 EDT" duration-ms="38033">
+      <class name="com.urbancollection.selenium.tests.CuponTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:25 EDT" name="setUp" finished-at="2026-04-02T20:24:26 EDT" duration-ms="856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_crearCuponCaminoFeliz()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:26 EDT" name="tc01_crearCuponCaminoFeliz" description="TC-01: Crear cupón de porcentaje válido - Camino Feliz" finished-at="2026-04-02T20:24:27 EDT" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_crearCuponCaminoFeliz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:27 EDT" name="tearDown" finished-at="2026-04-02T20:24:28 EDT" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:28 EDT" name="setUp" finished-at="2026-04-02T20:24:29 EDT" duration-ms="1132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_listarCupones()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:29 EDT" name="tc02_listarCupones" description="TC-02: Listar cupones - Camino Feliz" finished-at="2026-04-02T20:24:29 EDT" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_listarCupones -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:29 EDT" name="tearDown" finished-at="2026-04-02T20:24:29 EDT" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:29 EDT" name="setUp" finished-at="2026-04-02T20:24:30 EDT" duration-ms="763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_crearCuponMontoFijo()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:30 EDT" name="tc03_crearCuponMontoFijo" description="TC-03: Crear cupón de monto fijo - Camino Feliz" finished-at="2026-04-02T20:24:31 EDT" duration-ms="1069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_crearCuponMontoFijo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:31 EDT" name="tearDown" finished-at="2026-04-02T20:24:31 EDT" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:31 EDT" name="setUp" finished-at="2026-04-02T20:24:32 EDT" duration-ms="750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_crearCuponSinCodigo()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:32 EDT" name="tc04_crearCuponSinCodigo" description="TC-04: Crear cupón sin código - Prueba Negativa" finished-at="2026-04-02T20:24:43 EDT" duration-ms="10918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_crearCuponSinCodigo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:43 EDT" name="tearDown" finished-at="2026-04-02T20:24:43 EDT" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:43 EDT" name="setUp" finished-at="2026-04-02T20:24:44 EDT" duration-ms="884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_crearCuponDescuentoNegativo()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:44 EDT" name="tc05_crearCuponDescuentoNegativo" description="TC-05: Descuento negativo - Prueba Negativa" finished-at="2026-04-02T20:24:55 EDT" duration-ms="10937" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_crearCuponDescuentoNegativo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:55 EDT" name="tearDown" finished-at="2026-04-02T20:24:57 EDT" duration-ms="1826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:57 EDT" name="setUp" finished-at="2026-04-02T20:24:58 EDT" duration-ms="872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_crearCuponCodigo100Chars()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:58 EDT" name="tc06_crearCuponCodigo100Chars" description="TC-06: Código con 100 caracteres - Prueba de Límites" finished-at="2026-04-02T20:24:59 EDT" duration-ms="1099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_crearCuponCodigo100Chars -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:59 EDT" name="tearDown" finished-at="2026-04-02T20:24:59 EDT" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:24:59 EDT" name="setUp" finished-at="2026-04-02T20:25:00 EDT" duration-ms="881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_crearCuponCodigo101Chars()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:25:00 EDT" name="tc07_crearCuponCodigo101Chars" description="TC-07: Código con 101 caracteres - Prueba de Límites" finished-at="2026-04-02T20:25:01 EDT" duration-ms="950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_crearCuponCodigo101Chars -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:25:01 EDT" name="tearDown" finished-at="2026-04-02T20:25:01 EDT" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:25:01 EDT" name="setUp" finished-at="2026-04-02T20:25:02 EDT" duration-ms="842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_accederFormularioEdicion()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:25:02 EDT" name="tc08_accederFormularioEdicion" description="TC-08: Acceder formulario de edición - Camino Feliz" finished-at="2026-04-02T20:25:03 EDT" duration-ms="944" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_accederFormularioEdicion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.CuponTest@538fb761]" started-at="2026-04-02T20:25:03 EDT" name="tearDown" finished-at="2026-04-02T20:25:03 EDT" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbancollection.selenium.tests.CuponTest -->
+    </test> <!-- HU-03: Gestión de Cupones -->
+    <test started-at="2026-04-02T20:25:03 EDT" name="HU-04: Gestión de Envíos" finished-at="2026-04-02T20:25:38 EDT" duration-ms="35155">
+      <class name="com.urbancollection.selenium.tests.EnvioTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:03 EDT" name="setUp" finished-at="2026-04-02T20:25:04 EDT" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_listarEnvios()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:04 EDT" name="tc01_listarEnvios" description="TC-01: Listar envíos - Camino Feliz" finished-at="2026-04-02T20:25:05 EDT" duration-ms="581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_listarEnvios -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:05 EDT" name="tearDown" finished-at="2026-04-02T20:25:05 EDT" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:05 EDT" name="setUp" finished-at="2026-04-02T20:25:06 EDT" duration-ms="802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_accederFormularioCrear()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:06 EDT" name="tc02_accederFormularioCrear" description="TC-02: Acceder formulario crear envío - Camino Feliz" finished-at="2026-04-02T20:25:06 EDT" duration-ms="514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_accederFormularioCrear -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:06 EDT" name="tearDown" finished-at="2026-04-02T20:25:06 EDT" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:06 EDT" name="setUp" finished-at="2026-04-02T20:25:07 EDT" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_crearEnvioSinTracking()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:07 EDT" name="tc03_crearEnvioSinTracking" description="TC-03: Crear envío sin tracking - Prueba Negativa" finished-at="2026-04-02T20:25:18 EDT" duration-ms="11206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_crearEnvioSinTracking -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:18 EDT" name="tearDown" finished-at="2026-04-02T20:25:19 EDT" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:19 EDT" name="setUp" finished-at="2026-04-02T20:25:19 EDT" duration-ms="897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_accederEnvioIdInexistente()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:19 EDT" name="tc04_accederEnvioIdInexistente" description="TC-04: Acceder envío con ID inexistente - Prueba Negativa" finished-at="2026-04-02T20:25:20 EDT" duration-ms="777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_accederEnvioIdInexistente -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:20 EDT" name="tearDown" finished-at="2026-04-02T20:25:20 EDT" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:20 EDT" name="setUp" finished-at="2026-04-02T20:25:21 EDT" duration-ms="779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_trackingLimite100Chars()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:21 EDT" name="tc05_trackingLimite100Chars" description="TC-05: Tracking con 100 caracteres - Prueba de Límites" finished-at="2026-04-02T20:25:23 EDT" duration-ms="1317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_trackingLimite100Chars -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:23 EDT" name="tearDown" finished-at="2026-04-02T20:25:23 EDT" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:23 EDT" name="setUp" finished-at="2026-04-02T20:25:24 EDT" duration-ms="1017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_trackingExcedeLimite()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:24 EDT" name="tc06_trackingExcedeLimite" description="TC-06: Tracking con 101 caracteres - Prueba de Límites" finished-at="2026-04-02T20:25:35 EDT" duration-ms="11057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_trackingExcedeLimite -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:35 EDT" name="tearDown" finished-at="2026-04-02T20:25:35 EDT" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:35 EDT" name="setUp" finished-at="2026-04-02T20:25:36 EDT" duration-ms="874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_accederFormularioEdicion()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:36 EDT" name="tc07_accederFormularioEdicion" description="TC-07: Acceder formulario edición envío - Camino Feliz" finished-at="2026-04-02T20:25:38 EDT" duration-ms="2144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_accederFormularioEdicion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.EnvioTest@9423344]" started-at="2026-04-02T20:25:38 EDT" name="tearDown" finished-at="2026-04-02T20:25:38 EDT" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbancollection.selenium.tests.EnvioTest -->
+    </test> <!-- HU-04: Gestión de Envíos -->
+    <test started-at="2026-04-02T20:25:38 EDT" name="HU-05: Panel Administrativo" finished-at="2026-04-02T20:25:51 EDT" duration-ms="12332">
+      <class name="com.urbancollection.selenium.tests.DashboardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:38 EDT" name="setUp" finished-at="2026-04-02T20:25:39 EDT" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_accederDashboard()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:39 EDT" name="tc01_accederDashboard" description="TC-01: Acceder al dashboard - Camino Feliz" finished-at="2026-04-02T20:25:40 EDT" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_accederDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:40 EDT" name="tearDown" finished-at="2026-04-02T20:25:40 EDT" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:40 EDT" name="setUp" finished-at="2026-04-02T20:25:41 EDT" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_accederDesdeRaiz()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:41 EDT" name="tc02_accederDesdeRaiz" description="TC-02: Acceder desde URL raíz - Camino Feliz" finished-at="2026-04-02T20:25:41 EDT" duration-ms="615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_accederDesdeRaiz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:41 EDT" name="tearDown" finished-at="2026-04-02T20:25:42 EDT" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:42 EDT" name="setUp" finished-at="2026-04-02T20:25:42 EDT" duration-ms="744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc03_navegarAProductos()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:42 EDT" name="tc03_navegarAProductos" description="TC-03: Navegar a Productos desde menú - Camino Feliz" finished-at="2026-04-02T20:25:43 EDT" duration-ms="686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_navegarAProductos -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:43 EDT" name="tearDown" finished-at="2026-04-02T20:25:43 EDT" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:43 EDT" name="setUp" finished-at="2026-04-02T20:25:44 EDT" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc04_navegarAUsuarios()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:44 EDT" name="tc04_navegarAUsuarios" description="TC-04: Navegar a Usuarios desde menú - Camino Feliz" finished-at="2026-04-02T20:25:45 EDT" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_navegarAUsuarios -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:45 EDT" name="tearDown" finished-at="2026-04-02T20:25:45 EDT" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:45 EDT" name="setUp" finished-at="2026-04-02T20:25:46 EDT" duration-ms="841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_rutaInexistente()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:46 EDT" name="tc05_rutaInexistente" description="TC-05: Acceder ruta inexistente - Prueba Negativa" finished-at="2026-04-02T20:25:46 EDT" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_rutaInexistente -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:46 EDT" name="tearDown" finished-at="2026-04-02T20:25:46 EDT" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:46 EDT" name="setUp" finished-at="2026-04-02T20:25:47 EDT" duration-ms="804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc06_accederReportes()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:47 EDT" name="tc06_accederReportes" description="TC-06: Acceder módulo de reportes - Camino Feliz" finished-at="2026-04-02T20:25:47 EDT" duration-ms="595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_accederReportes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:47 EDT" name="tearDown" finished-at="2026-04-02T20:25:48 EDT" duration-ms="171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:48 EDT" name="setUp" finished-at="2026-04-02T20:25:48 EDT" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc07_accederWebSinSubruta()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:48 EDT" name="tc07_accederWebSinSubruta" description="TC-07: Acceder /web sin sub-ruta - Prueba de Límites" finished-at="2026-04-02T20:25:49 EDT" duration-ms="616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_accederWebSinSubruta -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:49 EDT" name="tearDown" finished-at="2026-04-02T20:25:49 EDT" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:49 EDT" name="setUp" finished-at="2026-04-02T20:25:50 EDT" duration-ms="776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc08_dashboardConParametrosExtra()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:50 EDT" name="tc08_dashboardConParametrosExtra" description="TC-08: Dashboard con parámetros extra - Prueba de Límites" finished-at="2026-04-02T20:25:50 EDT" duration-ms="580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_dashboardConParametrosExtra -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbancollection.selenium.tests.DashboardTest@3f2bf80d]" started-at="2026-04-02T20:25:50 EDT" name="tearDown" finished-at="2026-04-02T20:25:51 EDT" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbancollection.selenium.tests.DashboardTest -->
+    </test> <!-- HU-05: Panel Administrativo -->
+  </suite> <!-- Urban Collection - Suite de Pruebas -->
+</testng-results>

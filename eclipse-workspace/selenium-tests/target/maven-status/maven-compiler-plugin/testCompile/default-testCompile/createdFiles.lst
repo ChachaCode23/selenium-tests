@@ -1,0 +1,14 @@
+com\urbancollection\selenium\tests\DashboardTest.class
+com\urbancollection\selenium\tests\UsuarioTest.class
+com\urbancollection\selenium\utils\ExtentReportListener.class
+com\urbancollection\selenium\tests\ProductoTest.class
+com\urbancollection\selenium\pages\EnvioPage.class
+com\urbancollection\selenium\pages\UsuarioPage.class
+com\urbancollection\selenium\pages\ProductoPage.class
+com\urbancollection\selenium\tests\CuponTest.class
+com\urbancollection\selenium\tests\EnvioTest.class
+com\urbancollection\selenium\pages\DashboardPage.class
+com\urbancollection\selenium\pages\CuponPage.class
+com\urbancollection\selenium\utils\BaseTest.class
+com\urbancollection\selenium\utils\ScreenshotUtil.class
+com\urbancollection\selenium\utils\ExtentReportManager.class

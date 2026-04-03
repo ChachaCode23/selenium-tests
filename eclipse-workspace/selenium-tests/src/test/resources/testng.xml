@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Urban Collection - Suite de Pruebas" verbose="1">
+
+    <listeners>
+        <listener class-name="com.urbancollection.selenium.utils.ExtentReportListener"/>
+    </listeners>
+
+    <test name="HU-01: Gestión de Productos">
+        <classes>
+            <class name="com.urbancollection.selenium.tests.ProductoTest"/>
+        </classes>
+    </test>
+
+    <test name="HU-02: Gestión de Usuarios">
+        <classes>
+            <class name="com.urbancollection.selenium.tests.UsuarioTest"/>
+        </classes>
+    </test>
+
+    <test name="HU-03: Gestión de Cupones">
+        <classes>
+            <class name="com.urbancollection.selenium.tests.CuponTest"/>
+        </classes>
+    </test>
+
+    <test name="HU-04: Gestión de Envíos">
+        <classes>
+            <class name="com.urbancollection.selenium.tests.EnvioTest"/>
+        </classes>
+    </test>
+
+    <test name="HU-05: Panel Administrativo">
+        <classes>
+            <class name="com.urbancollection.selenium.tests.DashboardTest"/>
+        </classes>
+    </test>
+
+</suite>

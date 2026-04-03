@@ -1,0 +1,120 @@
+<html>
+<head>
+<title>TestNG:  HU-02: Gestión de Usuarios</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>HU-02: Gestión de Usuarios</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>8/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Apr 02 20:23:39 EDT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>45 seconds (45971 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc03_crearUsuarioSinNombre()'><b>tc03_crearUsuarioSinNombre</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-03: Crear usuario sin nombre - Prueba Negativa</td>
+<td></td>
+<td>10</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc05_crearUsuarioEmailInvalido()'><b>tc05_crearUsuarioEmailInvalido</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-05: Email con formato inválido - Prueba Negativa</td>
+<td></td>
+<td>10</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc04_crearUsuarioSinEmail()'><b>tc04_crearUsuarioSinEmail</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-04: Crear usuario sin email - Prueba Negativa</td>
+<td></td>
+<td>10</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc08_accederFormularioEdicion()'><b>tc08_accederFormularioEdicion</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-08: Acceder formulario de edición - Camino Feliz</td>
+<td></td>
+<td>0</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc02_listarUsuarios()'><b>tc02_listarUsuarios</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-02: Listar usuarios - Camino Feliz</td>
+<td></td>
+<td>0</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc06_crearUsuarioNombreMinimo()'><b>tc06_crearUsuarioNombreMinimo</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-06: Nombre con 1 carácter - Prueba de Límites</td>
+<td></td>
+<td>0</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc01_crearUsuarioCaminoFeliz()'><b>tc01_crearUsuarioCaminoFeliz</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-01: Crear usuario válido - Camino Feliz</td>
+<td></td>
+<td>1</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+<tr>
+<td title='com.urbancollection.selenium.tests.UsuarioTest.tc07_crearUsuarioEmailLimite()'><b>tc07_crearUsuarioEmailLimite</b><br>Test class: com.urbancollection.selenium.tests.UsuarioTest<br>Test method: TC-07: Email con 150 caracteres - Prueba de Límites</td>
+<td></td>
+<td>1</td>
+<td>com.urbancollection.selenium.tests.UsuarioTest@7d7d7b1a</td></tr>
+</table><p>
+</body>
+</html>
